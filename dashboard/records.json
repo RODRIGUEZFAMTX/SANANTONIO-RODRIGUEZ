@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-23T21:28:22.043689+00:00",
+  "fetched_at": "2026-12-24T21:07:44.483289+00:00",
   "version": "v10",
   "source": "Bexar County Clerk + BCAD ArcGIS",
   "date_range": {
-    "start": "2026-12-09",
-    "end": "2026-12-23",
+    "start": "2026-12-10",
+    "end": "2026-12-24",
     "days": 14
   },
   "total": 0,
